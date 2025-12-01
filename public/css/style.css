@@ -1,0 +1,312 @@
+/* ==================== GLOBAL RESET ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #D4A574 0%, #8B4513 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ==================== CONTAINER ==================== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #FFF8F0;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #5D4037;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================== BUTTONS ==================== */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-add {
+    background: #6F4E37;
+    color: white;
+    margin-bottom: 20px;
+    padding: 12px 24px;
+}
+
+.btn-add:hover {
+    background: #5D4037;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-edit {
+    background: #FFA726;
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.85em;
+}
+
+.btn-edit:hover {
+    background: #FB8C00;
+}
+
+.btn-delete {
+    background: #E53935;
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.85em;
+    margin-left: 5px;
+}
+
+.btn-delete:hover {
+    background: #C62828;
+}
+
+.btn-submit {
+    background: #6F4E37;
+    color: white;
+    padding: 12px 30px;
+    margin-right: 10px;
+    font-size: 1em;
+}
+
+.btn-submit:hover {
+    background: #5D4037;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cancel {
+    background: #757575;
+    color: white;
+    padding: 12px 30px;
+    font-size: 1em;
+}
+
+.btn-cancel:hover {
+    background: #616161;
+}
+
+/* ==================== TABLE ==================== */
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background: #6F4E37;
+    color: white;
+}
+
+th {
+    padding: 14px 12px;
+    text-align: left;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85em;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 12px;
+    text-align: left;
+    font-size: 0.95em;
+    color: #333;
+}
+
+tbody tr {
+    border-bottom: 1px solid #E0E0E0;
+    transition: background 0.2s ease;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #FFF3E0;
+}
+
+/* Badge untuk category */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #8D6E63;
+    color: white;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+
+/* Badge count untuk jumlah items */
+.badge-count {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #4CAF50;
+    color: white;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-secondary {
+    background: #8D6E63;
+    color: white;
+    padding: 10px 20px;
+}
+
+.btn-secondary:hover {
+    background: #6D4C41;
+}
+
+/* ==================== FORMS ==================== */
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #5D4037;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+.required {
+    color: #E53935;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #D7CCC8;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #6F4E37;
+    box-shadow: 0 0 0 3px rgba(111, 78, 55, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #BCAAA4;
+}
+
+.form-actions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #E0E0E0;
+    text-align: left;
+}
+
+/* ==================== ALERTS ==================== */
+.alert {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 0.95em;
+}
+
+.alert ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.alert-success {
+    background: #C8E6C9;
+    color: #2E7D32;
+    border-left: 5px solid #4CAF50;
+}
+
+.alert-error {
+    background: #FFCDD2;
+    color: #C62828;
+    border-left: 5px solid #F44336;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    table {
+        font-size: 0.85em;
+    }
+
+    th, td {
+        padding: 10px 8px;
+    }
+
+    .btn {
+        padding: 8px 12px;
+        font-size: 0.85em;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+}
